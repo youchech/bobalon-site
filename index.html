@@ -1,24 +1,396 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bobalon</title><meta name="description" content="Bobalon: gentle, fun learning videos for children aged 1 to 4.">
-<link rel="icon" href="favicon.png"><style>:root{--bg:#FFF8EC;--ink:#2b2238;--soft:#6a5f78;--red:#F23B3B;--card:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#1E2240;--ink:#F3EEFC;--soft:#B9B0CC;--card:#2A2F55}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:760px;margin:0 auto;padding:32px 16px 48px}a{color:var(--red)}h1,h2{line-height:1.2}
-.logo{width:100%;max-width:520px;height:auto;display:block;margin:8px auto 16px}
-.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px}
-.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px;padding:0;list-style:none}
-.cast li{background:var(--card);border-radius:14px;padding:10px 14px}footer{margin-top:40px;font-size:15px;color:var(--soft)}</style></head><body><main>
-<img class="logo" src="logo.png" alt="bobalon">
-<h1>Fun learning videos for little ones</h1>
-<p>Bobalon is a YouTube channel for children aged 1 to 4. Six round animal friends meet every day at the park next door,
-and help little ones learn colors, numbers, shapes, words and everyday routines with songs, questions and gentle fun.</p>
-<p><a class="cta" href="https://www.youtube.com/@BobalonKids">Watch on YouTube</a></p>
-<h2>Meet the friends</h2>
-<ul class="cast"><li><b>Bobo</b><br>a bear cub with big hugs</li><li><b>Kiki</b><br>a tiny, curious chick</li>
-<li><b>Lala</b><br>a gentle bunny who loves to sing</li><li><b>Fofo</b><br>a frog who loves rain</li>
-<li><b>Mishmish</b><br>a playful kitten</li><li><b>Tortu</b><br>a slow and wise turtle</li></ul>
-<h2>For parents</h2>
-<p>All Bobalon videos are original, made for kids, and free of scary content. Watch together, ask the questions out loud,
-and sing along.</p>
-<footer><a href="">Home</a> · <a href="privacy/">Privacy</a> · <a href="terms/">Terms</a> · © 2026 Bobalon</footer>
-</main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bobalon · Fun learning videos for little ones</title>
+<meta name="description" content="Bobalon is a YouTube channel for children aged 1 to 4. Six round animal friends at the park help little ones learn colors, numbers, shapes, words and routines.">
+<meta name="theme-color" content="#8ED1FC">
+<meta property="og:title" content="Bobalon · Fun learning videos for little ones">
+<meta property="og:description" content="Colors, numbers, shapes, words and gentle routines with Bobo, Kiki, Lala, Fofo, Mishmish and Tortu. For ages 1 to 4.">
+<meta property="og:image" content="https://bobalon.com/logo.png">
+<meta property="og:url" content="https://bobalon.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@800;900&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#F03A3A;--red-d:#C92424;--yellow:#FFD23F;--yellow-d:#E0A800;--blue:#1F6FE0;--blue-d:#1550A8;--ink:#2b2238;--soft:#5f5470;
+--cream:#FFF8EE;--sky:#8ED1FC;--sky2:#D7F0FF;--grass:#7ED957;--grass-d:#4FAE34;--card:#fff;--pink:#FFE3EC;--mint:#DDF7E3;--lemon:#FFF3C2;--peach:#FFE6D3;--ice:#E1EEFF;--sage:#E6F4D8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:600 18px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Grandstander,Nunito,sans-serif;font-weight:900;line-height:1.05;margin:0;letter-spacing:-.01em}
+a{color:var(--blue)}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:4px solid var(--blue);outline-offset:3px;border-radius:12px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:60px;padding:12px 28px;border-radius:999px;border:0;
+ font:900 22px/1 Grandstander,Nunito,sans-serif;text-decoration:none;cursor:pointer;color:#fff;background:var(--red);
+ box-shadow:0 6px 0 var(--red-d),0 10px 20px rgba(0,0,0,.12);transition:transform .12s,box-shadow .12s;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--red-d)}
+.btn.y{background:var(--yellow);color:var(--ink);box-shadow:0 6px 0 var(--yellow-d),0 10px 20px rgba(0,0,0,.12)}
+.btn.y:active{box-shadow:0 2px 0 var(--yellow-d)}
+.btn.b{background:var(--blue);box-shadow:0 6px 0 var(--blue-d),0 10px 20px rgba(0,0,0,.12)}
+.btn.b:active{box-shadow:0 2px 0 var(--blue-d)}
+.btn svg{width:26px;height:26px;flex:none}
+
+/* ---------- top bar ---------- */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:12px max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.top nav{display:flex;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.85);color:var(--ink);
+ text-decoration:none;font-weight:800;font-size:16px;border:0;cursor:pointer;box-shadow:0 3px 0 rgba(43,34,56,.12);font-family:inherit}
+.pill:hover{background:#fff}
+#sound[aria-pressed=false] .on,#sound[aria-pressed=true] .off{display:none}
+
+/* ---------- hero park ---------- */
+.park{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky) 0%,var(--sky2) 62%,#EAF8FF 100%);padding-top:70px;text-align:center}
+.sun{position:absolute;top:70px;right:3%;width:170px;height:170px}
+.sun .rays{transform-origin:110px 110px;animation:spin 30s linear infinite}
+.cloud{position:absolute;width:160px;opacity:.95;animation:drift linear infinite}
+.cloud.c1{top:90px;left:-180px;animation-duration:55s}
+.cloud.c2{top:190px;left:-180px;width:110px;animation-duration:75s;animation-delay:-30s}
+.cloud.c3{top:40px;left:-180px;width:130px;animation-duration:65s;animation-delay:-50s}
+.hero-logo{position:relative;z-index:2;width:min(560px,88vw);height:auto;display:block;margin:6px auto 0;animation:wobble 4s ease-in-out infinite;filter:drop-shadow(0 8px 0 rgba(43,34,56,.08))}
+.park h1{position:relative;z-index:2;font-size:clamp(28px,5vw,48px);color:var(--ink);margin:14px auto 0;max-width:16em;padding:0 16px}
+.park .sub{position:relative;z-index:2;font-size:clamp(17px,2.2vw,21px);color:var(--soft);margin:10px auto 0;max-width:30em;padding:0 16px}
+.cta{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:16px 18px;margin:26px 16px 0}
+.ground{position:relative;margin-top:20px;height:clamp(230px,30vw,320px)}
+.ground .hills{position:absolute;inset:auto 0 0 0;width:100%;height:100%}
+.gang{position:absolute;left:50%;bottom:clamp(34px,3.4vw,40px);transform:translateX(-50%);display:flex;align-items:flex-end;justify-content:center;gap:clamp(0px,1.4vw,18px);width:min(1000px,100%);padding:0 8px}
+.friend{position:relative;flex:1 1 0;max-width:150px;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;font:inherit;color:inherit}
+.friend .art{width:100%;height:auto;display:block;overflow:visible}
+.friend .body{display:block;transform-origin:50% 100%;animation:bob 2.6s ease-in-out infinite}
+.friend:nth-child(2) .body{animation-delay:-.4s}.friend:nth-child(3) .body{animation-delay:-.9s}.friend:nth-child(4) .body{animation-delay:-1.3s}
+.friend:nth-child(5) .body{animation-delay:-1.8s}.friend:nth-child(6) .body{animation-delay:-2.2s}
+.friend.jump .body{animation:jump .7s cubic-bezier(.3,1.6,.5,1)}
+.friend .name{display:block;font:900 clamp(13px,1.8vw,18px)/1 Grandstander,sans-serif;color:#fff;background:rgba(43,34,56,.55);border-radius:99px;padding:5px 10px;margin:2px auto 0;width:max-content;max-width:100%}
+.bubble{position:absolute;left:50%;bottom:100%;transform:translate(-50%,10px) scale(.6);opacity:0;pointer-events:none;background:#fff;color:var(--ink);
+ font:900 clamp(14px,1.8vw,19px)/1.15 Grandstander,sans-serif;padding:10px 14px;border-radius:18px;white-space:nowrap;box-shadow:0 4px 0 rgba(43,34,56,.12);transition:.25s cubic-bezier(.3,1.6,.5,1);z-index:3}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-9px;margin-left:-9px;border:9px solid transparent;border-bottom:0;border-top-color:#fff}
+.friend.talk .bubble{opacity:1;transform:translate(-50%,-4px) scale(1)}
+.hint{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);z-index:2;font-weight:800;font-size:15px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25);white-space:nowrap}
+.float-b{position:absolute;z-index:1;width:46px;animation:floaty 7s ease-in-out infinite}
+
+/* ---------- sections ---------- */
+section{position:relative;padding:clamp(48px,7vw,84px) 0}
+.sec-h{text-align:center;margin-bottom:clamp(24px,4vw,40px)}
+.sec-h h2{font-size:clamp(32px,5.4vw,54px)}
+.sec-h p{margin:10px auto 0;max-width:36em;color:var(--soft);font-size:clamp(17px,2vw,20px)}
+.tag{display:inline-block;font:900 16px/1 Grandstander,sans-serif;padding:8px 16px;border-radius:999px;background:var(--yellow);color:var(--ink);margin-bottom:12px;transform:rotate(-3deg)}
+.wave{display:block;width:100%;height:60px;margin-bottom:-1px}
+
+/* ---------- videos ---------- */
+.watch{background:var(--yellow)}
+.watch .sec-h p{color:#5a4a20}
+.watch .tag{background:var(--red);color:#fff}
+.feature{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start}
+.player{position:relative;aspect-ratio:16/9;border-radius:28px;overflow:hidden;background:#2b2238;border:6px solid #fff;box-shadow:0 10px 0 rgba(43,34,56,.15)}
+.player.tall{aspect-ratio:9/16}
+.player button{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#2b2238 center/cover no-repeat}
+.player button::after{content:"";position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5.5v13l11-6.5z' fill='%23fff'/%3E%3C/svg%3E") 54% 50%/46px no-repeat;box-shadow:0 6px 0 var(--red-d);transition:transform .15s}
+.player button:hover::after{transform:scale(1.1)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vt{font:900 clamp(20px,2.4vw,26px)/1.15 Grandstander,sans-serif;margin:16px 4px 0}
+.side h3{font-size:24px;margin:0 0 12px}
+.list{display:grid;gap:12px}
+.vcard{display:grid;grid-template-columns:132px minmax(0,1fr);gap:12px;align-items:center;background:#fff;border-radius:20px;padding:8px;text-decoration:none;color:var(--ink);box-shadow:0 5px 0 rgba(43,34,56,.1);transition:transform .15s;border:0;font:inherit;text-align:left;cursor:pointer;width:100%}
+.vcard:hover{transform:translateY(-3px) rotate(-.5deg)}
+.vcard img{width:132px;aspect-ratio:16/9;object-fit:cover;border-radius:14px;display:block;background:#eee}
+.vcard b{font-weight:800;font-size:16px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.shorts{margin-top:clamp(32px,5vw,48px)}
+.shorts h3{font-size:clamp(24px,3vw,30px);text-align:center;margin-bottom:16px}
+.srow{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px;justify-content:safe center}
+.srow .player{flex:0 0 clamp(170px,40vw,230px);scroll-snap-align:center;border-radius:24px}
+.more{text-align:center;margin-top:28px}
+.empty{background:#fff;border-radius:28px;padding:28px;text-align:center;box-shadow:0 10px 0 rgba(43,34,56,.15)}
+
+/* ---------- game ---------- */
+.play{background:var(--sky2)}
+.sky-box{position:relative;height:clamp(380px,55vw,480px);border-radius:32px;overflow:hidden;background:linear-gradient(180deg,#9ED8FF,#E6F6FF);border:6px solid #fff;box-shadow:0 10px 0 rgba(43,34,56,.12);touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.balloon{position:absolute;bottom:-160px;width:clamp(76px,11vw,104px);border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;animation:rise linear forwards}
+.balloon svg{width:100%;height:auto;display:block;animation:sway 2.4s ease-in-out infinite alternate}
+.balloon.pop{animation:none}
+.balloon.pop svg{animation:popit .3s ease-out forwards}
+.said{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) scale(.4);opacity:0;font:900 clamp(48px,9vw,96px)/1 Grandstander,sans-serif;-webkit-text-stroke:6px #fff;paint-order:stroke fill;pointer-events:none;transition:.3s cubic-bezier(.3,1.6,.5,1);z-index:4}
+.said.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.score{position:absolute;top:14px;left:14px;z-index:4;background:#fff;border-radius:999px;padding:8px 16px;font:900 20px/1 Grandstander,sans-serif}
+.start{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:rgba(158,216,255,.55)}
+.game-note{text-align:center;color:var(--soft);font-size:16px;margin-top:16px}
+
+/* ---------- friends ---------- */
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,24px)}
+.card{position:relative;border-radius:32px;padding:16px 18px 22px;text-align:center;border:0;font:inherit;color:inherit;cursor:pointer;transition:transform .2s;box-shadow:0 8px 0 rgba(43,34,56,.08)}
+.card:hover{transform:translateY(-4px) rotate(-1deg)}
+.card:nth-child(even):hover{transform:translateY(-4px) rotate(1deg)}
+.card .art{width:min(170px,80%);height:auto;display:block;margin:0 auto;overflow:visible}
+.card .body{display:block;transform-origin:50% 100%}
+.card.jump .body{animation:jump .7s cubic-bezier(.3,1.6,.5,1)}
+.card h3{font-size:clamp(26px,3vw,34px);margin-top:4px}
+.card p{margin:6px 0 0;font-size:17px;line-height:1.4}
+.card .says{display:inline-block;margin-top:12px;font:800 15px/1 Grandstander,sans-serif;background:#fff;border-radius:999px;padding:8px 14px}
+.c-bobo{background:var(--peach)}.c-kiki{background:var(--lemon)}.c-lala{background:var(--pink)}.c-fofo{background:var(--mint)}.c-mish{background:#FFE9D6}.c-tortu{background:var(--sage)}
+
+/* ---------- parents ---------- */
+.parents{background:#fff}
+.parents .tag{background:var(--blue);color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{background:var(--cream);border-radius:28px;padding:24px}
+.tile .ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;margin-bottom:12px}
+.tile h3{font-size:24px;margin-bottom:8px}
+.tile p,.tile li{font-size:17px;color:#4a4058;margin:0}
+.tile ul{margin:0;padding-left:1.1em}
+.tile li+li{margin-top:4px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}
+.week span{display:grid;place-items:center;aspect-ratio:1;border-radius:14px;font:900 15px/1 Grandstander,sans-serif;background:#fff}
+.week .ep{background:var(--red);color:#fff}.week .sh{background:var(--yellow)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:15px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:5px;vertical-align:-2px;margin-right:5px}
+
+/* ---------- footer ---------- */
+footer{background:var(--grass-d);color:#fff;padding:20px 0 calc(28px + env(safe-area-inset-bottom));text-align:center}
+footer .art{width:84px;height:auto}
+footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 10px;margin:14px 0 10px}
+footer a{color:#fff;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.18);min-height:44px;display:inline-flex;align-items:center}
+footer a:hover{background:rgba(255,255,255,.3)}
+footer small{display:block;opacity:.9;font-size:15px}
+
+/* ---------- motion ---------- */
+.eye{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
+@keyframes bob{0%,100%{transform:translateY(0) scale(1,1)}50%{transform:translateY(-8px) scale(.97,1.03)}}
+@keyframes jump{0%{transform:translateY(0) scale(1.1,.9)}35%{transform:translateY(-60px) scale(.92,1.1) rotate(-6deg)}70%{transform:translateY(0) scale(1.12,.88)}100%{transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(calc(100vw + 360px))}}
+@keyframes wobble{0%,100%{transform:rotate(-1.5deg) scale(1)}50%{transform:rotate(1.5deg) scale(1.03)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-22px) rotate(4deg)}}
+@keyframes rise{to{transform:translateY(calc(-1 * var(--h,600px) - 220px))}}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+@keyframes popit{0%{transform:scale(1)}50%{transform:scale(1.35);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}.cloud{display:none}}
+
+/* ---------- small screens ---------- */
+@media (max-width:860px){
+ .feature{grid-template-columns:minmax(0,1fr)}
+ .tiles{grid-template-columns:minmax(0,1fr)}
+ .cast{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+ body{font-size:17px}
+ .btn{font-size:20px;min-height:56px;padding:12px 22px;width:100%;max-width:340px}
+ .top nav .pill:not(#sound){display:none}
+ .sun{width:110px;height:110px;top:58px;right:-24px}
+ .float-b{display:none}
+ .friend .name{font-size:12px;padding:4px 7px}
+ .vcard{grid-template-columns:110px minmax(0,1fr)}.vcard img{width:110px}
+ .card{padding:12px 10px 16px;border-radius:24px}.card p{font-size:15px}
+ .hint{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header class="park" id="top">
+ <div class="top">
+  <a class="pill" href="https://www.youtube.com/@BobalonKids" aria-label="Bobalon on YouTube">
+   <svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><rect width="26" height="18" rx="5" fill="#F03A3A"/><path d="M10.5 5v8l7-4z" fill="#fff"/></svg>@BobalonKids</a>
+  <nav aria-label="Page">
+   <a class="pill" href="#watch">Watch</a>
+   <a class="pill" href="#play">Play</a>
+   <a class="pill" href="#parents">Grown-ups</a>
+   <button class="pill" id="sound" type="button" aria-pressed="true" aria-label="Sound"><span class="on">🔊 Sound on</span><span class="off">🔇 Sound off</span></button>
+  </nav>
+ </div>
+
+ <svg class="sun" viewBox="0 0 220 220" aria-hidden="true">
+  <g class="rays">
+   <g fill="#FFC93C"><ellipse cx="110" cy="14" rx="11" ry="20"/><ellipse cx="110" cy="206" rx="11" ry="20"/><ellipse cx="14" cy="110" rx="20" ry="11"/><ellipse cx="206" cy="110" rx="20" ry="11"/>
+   <ellipse cx="42" cy="42" rx="11" ry="20" transform="rotate(-45 42 42)"/><ellipse cx="178" cy="42" rx="11" ry="20" transform="rotate(45 178 42)"/><ellipse cx="42" cy="178" rx="11" ry="20" transform="rotate(45 42 178)"/><ellipse cx="178" cy="178" rx="11" ry="20" transform="rotate(-45 178 178)"/></g>
+  </g>
+  <circle cx="110" cy="110" r="62" fill="#FFD23F"/>
+  <ellipse cx="88" cy="110" rx="6" ry="8" fill="#2b2238"/><ellipse cx="132" cy="110" rx="6" ry="8" fill="#2b2238"/>
+  <path d="M96 128q14 14 28 0" stroke="#2b2238" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="78" cy="126" rx="8" ry="5" fill="#ff8a65" opacity=".6"/><ellipse cx="142" cy="126" rx="8" ry="5" fill="#ff8a65" opacity=".6"/>
+ </svg>
+ <svg class="cloud c1" viewBox="0 0 160 80" aria-hidden="true"><g fill="#fff"><circle cx="45" cy="50" r="26"/><circle cx="80" cy="36" r="32"/><circle cx="118" cy="50" r="24"/><rect x="20" y="48" width="120" height="28" rx="14"/></g></svg>
+ <svg class="cloud c2" viewBox="0 0 160 80" aria-hidden="true"><g fill="#fff"><circle cx="45" cy="50" r="26"/><circle cx="80" cy="36" r="32"/><circle cx="118" cy="50" r="24"/><rect x="20" y="48" width="120" height="28" rx="14"/></g></svg>
+ <svg class="cloud c3" viewBox="0 0 160 80" aria-hidden="true"><g fill="#fff"><circle cx="45" cy="50" r="26"/><circle cx="80" cy="36" r="32"/><circle cx="118" cy="50" r="24"/><rect x="20" y="48" width="120" height="28" rx="14"/></g></svg>
+ <svg class="float-b" style="left:6%;top:220px" viewBox="0 0 40 80" aria-hidden="true"><path d="M20 46q-6 14 2 32" stroke="#8a7a99" stroke-width="2" fill="none"/><ellipse cx="20" cy="22" rx="17" ry="21" fill="#1F6FE0"/><path d="M15 45l5-5 5 5z" fill="#1F6FE0"/><ellipse cx="13" cy="14" rx="4" ry="7" fill="#fff" opacity=".5" transform="rotate(25 13 14)"/></svg>
+ <svg class="float-b" style="right:12%;top:330px;animation-delay:-3s" viewBox="0 0 40 80" aria-hidden="true"><path d="M20 46q-6 14 2 32" stroke="#8a7a99" stroke-width="2" fill="none"/><ellipse cx="20" cy="22" rx="17" ry="21" fill="#F03A3A"/><path d="M15 45l5-5 5 5z" fill="#F03A3A"/><ellipse cx="13" cy="14" rx="4" ry="7" fill="#fff" opacity=".5" transform="rotate(25 13 14)"/></svg>
+
+ <picture>
+  <source srcset="logo-clear.webp" type="image/webp">
+  <img class="hero-logo" src="logo-clear.png" width="900" height="436" alt="Bobalon">
+ </picture>
+ <h1>Learn and play with six round friends!</h1>
+ <p class="sub">Colors, numbers, shapes, words and happy routines at the park. Gentle fun videos for little ones aged 1 to 4.</p>
+ <div class="cta">
+  <a class="btn" href="#watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg>Watch now</a>
+  <a class="btn y" href="https://www.youtube.com/@BobalonKids?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.1 1.8-1.9 3.3-3.1 5.4-3.1 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z" fill="#F03A3A"/></svg>Subscribe</a>
+ </div>
+
+ <div class="ground">
+  <svg class="hills" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+   <path d="M0 150 C 220 60 420 70 620 140 S 1060 70 1440 120 V320 H0Z" fill="#A6E27F"/>
+   <path d="M0 210 C 260 150 520 170 760 215 S 1200 160 1440 200 V320 H0Z" fill="#7ED957"/>
+   <g fill="#fff"><circle cx="160" cy="250" r="5"/><circle cx="420" cy="285" r="5"/><circle cx="980" cy="270" r="5"/><circle cx="1300" cy="250" r="5"/></g>
+   <g fill="#FFD23F"><circle cx="160" cy="250" r="2"/><circle cx="420" cy="285" r="2"/><circle cx="980" cy="270" r="2"/><circle cx="1300" cy="250" r="2"/></g>
+   <g fill="#F03A3A"><circle cx="260" cy="292" r="5"/><circle cx="1160" cy="296" r="5"/><circle cx="700" cy="300" r="5"/></g>
+  </svg>
+  <div class="gang" role="group" aria-label="Tap a friend to say hello">
+   <button class="friend" type="button" data-n="Bobo" data-say="Hello! I'm Bobo! Big hug!"><span class="bubble">Big hug!</span><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Bobo the bear" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#7B3F1D"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#7B3F1D"/><circle cx="36" cy="56" r="12" fill="#A0522D"/><circle cx="84" cy="56" r="12" fill="#A0522D"/><circle cx="36" cy="56" r="6" fill="#E8B48A"/><circle cx="84" cy="56" r="6" fill="#E8B48A"/><circle cx="60" cy="90" r="40" fill="#A0522D"/><ellipse cx="60" cy="104" rx="16" ry="12" fill="#E8C39E"/><ellipse cx="60" cy="99" rx="5" ry="3.5" fill="#2b2238"/><path d="M55 106q5 4 10 0" stroke="#2b2238" stroke-width="2.2" fill="none" stroke-linecap="round"/><g class="eye"><ellipse cx="48.95" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="81.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="81.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/></svg></span><span class="name">Bobo</span></button>
+   <button class="friend" type="button" data-n="Kiki" data-say="Peep peep! I'm Kiki!"><span class="bubble">Peep peep!</span><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Kiki the chick" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#FF9F1C"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#FF9F1C"/><ellipse cx="54" cy="48" rx="4" ry="9" fill="#FFC300" transform="rotate(-20 54 48)"/><ellipse cx="62" cy="46" rx="4" ry="10" fill="#FFC300"/><ellipse cx="22" cy="94" rx="7" ry="12" fill="#FFC300"/><ellipse cx="98" cy="94" rx="7" ry="12" fill="#FFC300"/><circle cx="60" cy="90" r="38" fill="#FFD93D"/><path d="M54 94L60 88L66 94L60 100Z" fill="#FF9F1C"/><ellipse cx="44" cy="70" rx="8" ry="5" fill="#fff" opacity=".4" transform="rotate(-25 44 70)"/><g class="eye"><ellipse cx="48.95" cy="82" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="79.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="82" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="79.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="92.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="92.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/></svg></span><span class="name">Kiki</span></button>
+   <button class="friend" type="button" data-n="Lala" data-say="La la la! I'm Lala!"><span class="bubble">La la la!</span><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Lala the bunny" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#F3C6D6"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#F3C6D6"/><ellipse cx="46" cy="40" rx="9" ry="26" fill="#FDF0F5" stroke="#F3C6D6" stroke-width="2"/><ellipse cx="74" cy="40" rx="9" ry="26" fill="#FDF0F5" stroke="#F3C6D6" stroke-width="2"/><ellipse cx="46" cy="42" rx="4" ry="17" fill="#F7B6CB"/><ellipse cx="74" cy="42" rx="4" ry="17" fill="#F7B6CB"/><circle cx="60" cy="92" r="36" fill="#FDF0F5" stroke="#F3C6D6" stroke-width="2"/><ellipse cx="60" cy="98" rx="4" ry="3" fill="#F48FB1"/><g class="eye"><ellipse cx="48.95" cy="88" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="85.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="88" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="85.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="98.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="98.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><path d="M55 103q5 4 10 0" stroke="#2b2238" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="name">Lala</span></button>
+   <button class="friend" type="button" data-n="Fofo" data-say="Ribbit! I'm Fofo! Hop hop!"><span class="bubble">Ribbit!</span><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Fofo the frog" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#3E8E2B"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#3E8E2B"/><circle cx="40" cy="64" r="15" fill="#6CC551"/><circle cx="80" cy="64" r="15" fill="#6CC551"/><ellipse cx="60" cy="98" rx="42" ry="32" fill="#6CC551"/><circle cx="40" cy="64" r="9" fill="#fff"/><circle cx="80" cy="64" r="9" fill="#fff"/><g class="eye"><circle cx="42" cy="65" r="5" fill="#2b2238"/></g><g class="eye"><circle cx="82" cy="65" r="5" fill="#2b2238"/></g><path d="M40 98Q60 114 80 98" stroke="#2b2238" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="39" cy="101" rx="5" ry="3.2" fill="#ff6b8b" opacity=".5"/><ellipse cx="81" cy="101" rx="5" ry="3.2" fill="#ff6b8b" opacity=".5"/></svg></span><span class="name">Fofo</span></button>
+   <button class="friend" type="button" data-n="Mishmish" data-say="Meow! I'm Mishmish!"><span class="bubble">Meow!</span><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Mishmish the kitten" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#D9822B"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#D9822B"/><path d="M28 74L34 40L56 60Z" fill="#F4A261"/><path d="M92 74L86 40L64 60Z" fill="#F4A261"/><path d="M33 66L36 50L47 61Z" fill="#F7C5A0"/><path d="M87 66L84 50L73 61Z" fill="#F7C5A0"/><circle cx="60" cy="90" r="38" fill="#F4A261"/><path d="M54 56V64M60 54V64M66 56V64" stroke="#D9822B" stroke-width="3" stroke-linecap="round"/><path d="M28 96H44M28 102H44M76 96H92M76 102H92" stroke="#D9822B" stroke-width="1.6" opacity=".7"/><path d="M57 95L60 98L63 95" fill="#E76F51"/><path d="M53 100q3.5 4 7 0q3.5 4 7 0" stroke="#2b2238" stroke-width="2.2" fill="none" stroke-linecap="round"/><g class="eye"><ellipse cx="48.95" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="81.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="81.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/></svg></span><span class="name">Mishmish</span></button>
+   <button class="friend" type="button" data-n="Tortu" data-say="Hello. I'm Tortu. Slow and steady!"><span class="bubble">Slow and steady!</span><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Tortu the turtle" class="art"><ellipse cx="60" cy="133" rx="40" ry="5" fill="#000" opacity=".1"/><ellipse cx="36" cy="124" rx="9" ry="6" fill="#8BC34A"/><ellipse cx="80" cy="124" rx="9" ry="6" fill="#8BC34A"/><circle cx="96" cy="94" r="20" fill="#8BC34A"/><path d="M18 120C18 80 36 62 62 62C86 62 92 84 92 120Z" fill="#2E7D32"/><path d="M40 78L56 72L70 80L70 98L54 104L40 96Z M30 104L40 96L54 104L54 118L30 118Z M70 98L84 104L86 118L54 118L54 104Z" fill="#43A047" stroke="#1B5E20" stroke-width="1.5"/><path d="M14 120H96" stroke="#1B5E20" stroke-width="4" stroke-linecap="round"/><g class="eye"><ellipse cx="89.5" cy="90" rx="2.5" ry="3.25" fill="#2b2238"/><circle cx="90.4" cy="88.8" r="0.95" fill="#fff"/></g><g class="eye"><ellipse cx="102.5" cy="90" rx="2.5" ry="3.25" fill="#2b2238"/><circle cx="103.4" cy="88.8" r="0.95" fill="#fff"/></g><ellipse cx="85.5" cy="94.5" rx="2.5" ry="1.6" fill="#ff6b8b" opacity=".5"/><ellipse cx="106.5" cy="94.5" rx="2.5" ry="1.6" fill="#ff6b8b" opacity=".5"/><path d="M93 94 q3 3.5 6 0" stroke="#2b2238" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg></span><span class="name">Tortu</span></button>
+  </div>
+  <div class="hint">👆 Tap a friend to say hello!</div>
+ </div>
+</header>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:#7ED957"><path d="M0 30 Q 180 0 360 30 T 720 30 T 1080 30 T 1440 30 V60 H0Z" fill="#FFD23F"/></svg>
+<section class="watch" id="watch">
+ <div class="wrap">
+  <div class="sec-h"><span class="tag">New at the park!</span><h2>Watch Bobalon</h2><p>New episodes every Monday, Wednesday and Friday, and fun Shorts on Tuesday, Thursday and Saturday.</p></div>
+  <div id="videos">
+   <div class="empty"><p>Our videos live on YouTube.</p><a class="btn" href="https://www.youtube.com/@BobalonKids">Open YouTube</a></div>
+  </div>
+  <div class="more"><a class="btn b" href="https://www.youtube.com/@BobalonKids/videos" target="_blank" rel="noopener">See all videos</a></div>
+ </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:#FFD23F"><path d="M0 30 Q 180 60 360 30 T 720 30 T 1080 30 T 1440 30 V60 H0Z" fill="#D7F0FF"/></svg>
+<section class="play" id="play">
+ <div class="wrap">
+  <div class="sec-h"><span class="tag">Let's play!</span><h2>Pop the balloons!</h2><p>Tap a balloon to pop it and hear its color. How many can you pop?</p></div>
+  <div class="sky-box" id="sky">
+   <div class="score" aria-live="polite">🎈 <span id="count">0</span></div>
+   <div class="said" id="said" aria-live="polite"></div>
+   <div class="start" id="start"><button class="btn" type="button" id="go">🎈 Start!</button></div>
+  </div>
+  <p class="game-note">Turn the sound on to hear the colors out loud.</p>
+ </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:#D7F0FF"><path d="M0 30 Q 180 0 360 30 T 720 30 T 1080 30 T 1440 30 V60 H0Z" fill="#FFF8EE"/></svg>
+<section class="friends" id="friends">
+ <div class="wrap">
+  <div class="sec-h"><span class="tag">Say hi!</span><h2>Meet the friends</h2><p>Six round animal friends meet every day at the park next door.</p></div>
+  <div class="cast">
+   <button class="card c-bobo" type="button" data-say="Hello! I'm Bobo the bear! I love big hugs!"><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Bobo the bear" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#7B3F1D"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#7B3F1D"/><circle cx="36" cy="56" r="12" fill="#A0522D"/><circle cx="84" cy="56" r="12" fill="#A0522D"/><circle cx="36" cy="56" r="6" fill="#E8B48A"/><circle cx="84" cy="56" r="6" fill="#E8B48A"/><circle cx="60" cy="90" r="40" fill="#A0522D"/><ellipse cx="60" cy="104" rx="16" ry="12" fill="#E8C39E"/><ellipse cx="60" cy="99" rx="5" ry="3.5" fill="#2b2238"/><path d="M55 106q5 4 10 0" stroke="#2b2238" stroke-width="2.2" fill="none" stroke-linecap="round"/><g class="eye"><ellipse cx="48.95" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="81.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="81.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/></svg></span><h3>Bobo</h3><p>A bear cub with big hugs, and a little bit clumsy.</p><span class="says">🔊 Big hug!</span></button>
+   <button class="card c-kiki" type="button" data-say="Peep peep! I'm Kiki the chick! Why? Why? Why?"><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Kiki the chick" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#FF9F1C"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#FF9F1C"/><ellipse cx="54" cy="48" rx="4" ry="9" fill="#FFC300" transform="rotate(-20 54 48)"/><ellipse cx="62" cy="46" rx="4" ry="10" fill="#FFC300"/><ellipse cx="22" cy="94" rx="7" ry="12" fill="#FFC300"/><ellipse cx="98" cy="94" rx="7" ry="12" fill="#FFC300"/><circle cx="60" cy="90" r="38" fill="#FFD93D"/><path d="M54 94L60 88L66 94L60 100Z" fill="#FF9F1C"/><ellipse cx="44" cy="70" rx="8" ry="5" fill="#fff" opacity=".4" transform="rotate(-25 44 70)"/><g class="eye"><ellipse cx="48.95" cy="82" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="79.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="82" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="79.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="92.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="92.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/></svg></span><h3>Kiki</h3><p>A tiny chick who always asks “why?”</p><span class="says">🔊 Peep peep!</span></button>
+   <button class="card c-lala" type="button" data-say="La la la! I'm Lala the bunny! I love to sing!"><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Lala the bunny" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#F3C6D6"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#F3C6D6"/><ellipse cx="46" cy="40" rx="9" ry="26" fill="#FDF0F5" stroke="#F3C6D6" stroke-width="2"/><ellipse cx="74" cy="40" rx="9" ry="26" fill="#FDF0F5" stroke="#F3C6D6" stroke-width="2"/><ellipse cx="46" cy="42" rx="4" ry="17" fill="#F7B6CB"/><ellipse cx="74" cy="42" rx="4" ry="17" fill="#F7B6CB"/><circle cx="60" cy="92" r="36" fill="#FDF0F5" stroke="#F3C6D6" stroke-width="2"/><ellipse cx="60" cy="98" rx="4" ry="3" fill="#F48FB1"/><g class="eye"><ellipse cx="48.95" cy="88" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="85.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="88" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="85.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="98.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="98.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><path d="M55 103q5 4 10 0" stroke="#2b2238" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><h3>Lala</h3><p>A gentle bunny who loves to hop and sing.</p><span class="says">🔊 La la la!</span></button>
+   <button class="card c-fofo" type="button" data-say="Ribbit! I'm Fofo the frog! I love the rain!"><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Fofo the frog" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#3E8E2B"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#3E8E2B"/><circle cx="40" cy="64" r="15" fill="#6CC551"/><circle cx="80" cy="64" r="15" fill="#6CC551"/><ellipse cx="60" cy="98" rx="42" ry="32" fill="#6CC551"/><circle cx="40" cy="64" r="9" fill="#fff"/><circle cx="80" cy="64" r="9" fill="#fff"/><g class="eye"><circle cx="42" cy="65" r="5" fill="#2b2238"/></g><g class="eye"><circle cx="82" cy="65" r="5" fill="#2b2238"/></g><path d="M40 98Q60 114 80 98" stroke="#2b2238" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="39" cy="101" rx="5" ry="3.2" fill="#ff6b8b" opacity=".5"/><ellipse cx="81" cy="101" rx="5" ry="3.2" fill="#ff6b8b" opacity=".5"/></svg></span><h3>Fofo</h3><p>A frog who jumps the highest and loves the rain.</p><span class="says">🔊 Ribbit!</span></button>
+   <button class="card c-mish" type="button" data-say="Meow! I'm Mishmish the kitten! Let's play ball!"><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Mishmish the kitten" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#D9822B"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#D9822B"/><path d="M28 74L34 40L56 60Z" fill="#F4A261"/><path d="M92 74L86 40L64 60Z" fill="#F4A261"/><path d="M33 66L36 50L47 61Z" fill="#F7C5A0"/><path d="M87 66L84 50L73 61Z" fill="#F7C5A0"/><circle cx="60" cy="90" r="38" fill="#F4A261"/><path d="M54 56V64M60 54V64M66 56V64" stroke="#D9822B" stroke-width="3" stroke-linecap="round"/><path d="M28 96H44M28 102H44M76 96H92M76 102H92" stroke="#D9822B" stroke-width="1.6" opacity=".7"/><path d="M57 95L60 98L63 95" fill="#E76F51"/><path d="M53 100q3.5 4 7 0q3.5 4 7 0" stroke="#2b2238" stroke-width="2.2" fill="none" stroke-linecap="round"/><g class="eye"><ellipse cx="48.95" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="81.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="84" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="81.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="94.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/></svg></span><h3>Mishmish</h3><p>A playful kitten who chases the bouncy ball.</p><span class="says">🔊 Meow!</span></button>
+   <button class="card c-tortu" type="button" data-say="Hello. I'm Tortu the turtle. Slow and steady!"><span class="body"><svg viewBox="0 6 120 134" role="img" aria-label="Tortu the turtle" class="art"><ellipse cx="60" cy="133" rx="40" ry="5" fill="#000" opacity=".1"/><ellipse cx="36" cy="124" rx="9" ry="6" fill="#8BC34A"/><ellipse cx="80" cy="124" rx="9" ry="6" fill="#8BC34A"/><circle cx="96" cy="94" r="20" fill="#8BC34A"/><path d="M18 120C18 80 36 62 62 62C86 62 92 84 92 120Z" fill="#2E7D32"/><path d="M40 78L56 72L70 80L70 98L54 104L40 96Z M30 104L40 96L54 104L54 118L30 118Z M70 98L84 104L86 118L54 118L54 104Z" fill="#43A047" stroke="#1B5E20" stroke-width="1.5"/><path d="M14 120H96" stroke="#1B5E20" stroke-width="4" stroke-linecap="round"/><g class="eye"><ellipse cx="89.5" cy="90" rx="2.5" ry="3.25" fill="#2b2238"/><circle cx="90.4" cy="88.8" r="0.95" fill="#fff"/></g><g class="eye"><ellipse cx="102.5" cy="90" rx="2.5" ry="3.25" fill="#2b2238"/><circle cx="103.4" cy="88.8" r="0.95" fill="#fff"/></g><ellipse cx="85.5" cy="94.5" rx="2.5" ry="1.6" fill="#ff6b8b" opacity=".5"/><ellipse cx="106.5" cy="94.5" rx="2.5" ry="1.6" fill="#ff6b8b" opacity=".5"/><path d="M93 94 q3 3.5 6 0" stroke="#2b2238" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg></span><h3>Tortu</h3><p>A slow, wise turtle who is never in a hurry.</p><span class="says">🔊 Slow and steady!</span></button>
+  </div>
+ </div>
+</section>
+
+<section class="parents" id="parents">
+ <div class="wrap">
+  <div class="sec-h"><span class="tag">For grown-ups</span><h2>Made for little ones</h2><p>Short, calm and cheerful videos that you can watch together.</p></div>
+  <div class="tiles">
+   <div class="tile"><div class="ic" style="background:#FFE3E3">🎨</div><h3>What they learn</h3>
+    <ul><li>Colors, numbers and shapes</li><li>First words and animal sounds</li><li>Routines like bedtime, bath and tidy up</li><li>Sharing, kindness and feelings</li></ul></div>
+   <div class="tile"><div class="ic" style="background:#FFF3C2">📅</div><h3>New every day but Sunday</h3>
+    <div class="week" aria-label="Episodes on Monday, Wednesday and Friday. Shorts on Tuesday, Thursday and Saturday."><span class="ep">M</span><span class="sh">T</span><span class="ep">W</span><span class="sh">T</span><span class="ep">F</span><span class="sh">S</span><span>S</span></div>
+    <div class="legend"><span><i style="background:var(--red)"></i>Episode</span><span><i style="background:var(--yellow)"></i>Short</span></div></div>
+   <div class="tile"><div class="ic" style="background:#E1EEFF">💛</div><h3>Gentle and safe</h3>
+    <p>Every video is original and marked “made for kids” on YouTube. No scary scenes, no loud surprises, and a calm pace with time to answer.</p></div>
+   <div class="tile"><div class="ic" style="background:#DDF7E3">🗣️</div><h3>Watch together</h3>
+    <p>The friends ask questions and then wait. Say the answers out loud with your child, point at the colors, and join in with the chants.</p></div>
+   <div class="tile"><div class="ic" style="background:#FFE6D3">⏰</div><h3>Screen time</h3>
+    <p>Children's doctors suggest very little screen time under 18 months, and about one hour a day of good shows for ages 2 to 5, best watched together.</p></div>
+   <div class="tile"><div class="ic" style="background:#F1E6FF">🔔</div><h3>Never miss a video</h3>
+    <p>Subscribe on YouTube and tap the bell to see each new episode first.</p>
+    <p style="margin-top:14px"><a class="btn y" href="https://www.youtube.com/@BobalonKids?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></p></div>
+  </div>
+ </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:#fff"><path d="M0 40 C 240 0 480 0 720 30 S 1200 60 1440 20 V60 H0Z" fill="#4FAE34"/></svg>
+<footer>
+ <div class="wrap">
+  <svg viewBox="0 6 120 134" role="img" aria-label="Kiki waving goodbye" class="art"><ellipse cx="60" cy="133" rx="30" ry="5" fill="#000" opacity=".1"/><ellipse cx="48" cy="126" rx="9" ry="6" fill="#FF9F1C"/><ellipse cx="72" cy="126" rx="9" ry="6" fill="#FF9F1C"/><ellipse cx="54" cy="48" rx="4" ry="9" fill="#FFC300" transform="rotate(-20 54 48)"/><ellipse cx="62" cy="46" rx="4" ry="10" fill="#FFC300"/><ellipse cx="22" cy="94" rx="7" ry="12" fill="#FFC300"/><ellipse cx="98" cy="94" rx="7" ry="12" fill="#FFC300"/><circle cx="60" cy="90" r="38" fill="#FFD93D"/><path d="M54 94L60 88L66 94L60 100Z" fill="#FF9F1C"/><ellipse cx="44" cy="70" rx="8" ry="5" fill="#fff" opacity=".4" transform="rotate(-25 44 70)"/><g class="eye"><ellipse cx="48.95" cy="82" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="50.480000000000004" cy="79.96" r="1.615" fill="#fff"/></g><g class="eye"><ellipse cx="71.05" cy="82" rx="4.25" ry="5.5249999999999995" fill="#2b2238"/><circle cx="72.58" cy="79.96" r="1.615" fill="#fff"/></g><ellipse cx="41.099999999999994" cy="92.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/><ellipse cx="78.9" cy="92.1" rx="4.5" ry="2.8800000000000003" fill="#ff6b8b" opacity=".5"/></svg>
+  <nav aria-label="Footer">
+   <a href="https://www.youtube.com/@BobalonKids">YouTube</a>
+   <a href="privacy/">Privacy</a>
+   <a href="terms/">Terms</a>
+   <a href="#top">Back to top ↑</a>
+  </nav>
+  <small>© 2026 Bobalon · Made with love for little ones</small>
+ </div>
+</footer>
+
+<script>
+(function(){
+ // ---------- sound ----------
+ var soundOn=true;try{soundOn=localStorage.getItem('bobalon-sound')!=='off'}catch(e){}
+ var sb=document.getElementById('sound');
+ function setSound(v){soundOn=v;sb.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem('bobalon-sound',v?'on':'off')}catch(e){};if(!v&&window.speechSynthesis)speechSynthesis.cancel()}
+ setSound(soundOn);sb.addEventListener('click',function(){setSound(!soundOn)});
+ var voice=null;
+ function pickVoice(){if(!window.speechSynthesis)return;var vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang)});
+  var pref=['Samantha','Google US English','Microsoft Aria','Microsoft Jenny','Karen','Moira'];
+  for(var i=0;i<pref.length&&!voice;i++)for(var j=0;j<vs.length;j++)if(vs[j].name.indexOf(pref[i])>-1){voice=vs[j];break}
+  if(!voice)voice=vs[0]||null}
+ if(window.speechSynthesis){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+ function say(t,pitch){if(!soundOn||!window.speechSynthesis)return;try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);if(voice)u.voice=voice;u.lang='en-US';u.rate=.9;u.pitch=pitch||1.4;speechSynthesis.speak(u)}catch(e){}}
+ var ac=null;
+ function blip(f,d,type){if(!soundOn)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;
+  o.type=type||'sine';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*2.2,t+d*.6);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+d);
+  o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d)}catch(e){}}
+
+ // ---------- tap a friend ----------
+ function hop(el){el.classList.remove('jump');void el.offsetWidth;el.classList.add('jump');
+  if(el.classList.contains('friend')){el.classList.add('talk');clearTimeout(el._t);el._t=setTimeout(function(){el.classList.remove('talk')},1800)}
+  blip(420,.25);say(el.getAttribute('data-say'),el.getAttribute('data-n')==='Tortu'?.9:1.4)}
+ document.querySelectorAll('.friend,.card').forEach(function(el){el.addEventListener('click',function(){hop(el)});el.addEventListener('animationend',function(e){if(e.animationName==='jump')el.classList.remove('jump')})});
+
+ // ---------- videos ----------
+ var box=document.getElementById('videos');
+ function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function clean(t){return String(t).replace(/\s*\|\s*Bobalon\s*$/i,'')}
+ function player(v,tall){return '<div class="player'+(tall?' tall':'')+'"><button type="button" data-id="'+esc(v.id)+'" aria-label="Play '+esc(clean(v.title))+'" style="background-image:url(https://i.ytimg.com/vi/'+esc(v.id)+'/hqdefault.jpg)"></button></div>'}
+ function play(btn){var id=btn.getAttribute('data-id');var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title='Bobalon video';btn.replaceWith(f)}
+ function render(d){var eps=(d.videos||[]).filter(function(v){return!v.short}),sh=(d.videos||[]).filter(function(v){return v.short});
+  if(!eps.length&&!sh.length)return;var h='';
+  if(eps.length){var f=eps[0];h+='<div class="feature"><div>'+player(f)+'<div class="vt">'+esc(clean(f.title))+'</div></div>';
+   if(eps.length>1){h+='<div class="side"><h3>More episodes</h3><div class="list">';
+    eps.slice(1,5).forEach(function(v){h+='<a class="vcard" href="https://www.youtube.com/watch?v='+esc(v.id)+'" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/vi/'+esc(v.id)+'/mqdefault.jpg" alt=""><b>'+esc(clean(v.title))+'</b></a>'});
+    h+='</div></div>'}else{h+='<div class="side"><h3>Coming soon</h3><div class="list"><div class="vcard" style="cursor:default;grid-template-columns:1fr"><b>A brand new episode arrives every Monday, Wednesday and Friday!</b></div></div></div>'}
+   h+='</div>'}
+  if(sh.length){h+='<div class="shorts"><h3>⚡ Bobalon Shorts</h3><div class="srow">';sh.slice(0,8).forEach(function(v){h+=player(v,true)});h+='</div></div>'}
+  box.innerHTML=h;box.querySelectorAll('.player button').forEach(function(b){b.addEventListener('click',function(){play(b)})})}
+ fetch('videos.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(render).catch(function(){});
+
+ // ---------- balloon game ----------
+ var sky=document.getElementById('sky'),said=document.getElementById('said'),cnt=document.getElementById('count'),n=0,timer=null,live=false;
+ var COLORS=[['Red','#F03A3A'],['Blue','#1F6FE0'],['Yellow','#FFC400'],['Green','#4FBF3A'],['Orange','#FF8A1F'],['Purple','#9B5DE5'],['Pink','#FF6FA8']];
+ function balloonSVG(c){return '<svg viewBox="0 0 60 120" aria-hidden="true"><path d="M30 70q-8 16 2 30t-2 20" stroke="#8a7a99" stroke-width="2" fill="none"/><path d="M24 72l6-7 6 7z" fill="'+c+'"/><ellipse cx="30" cy="36" rx="27" ry="33" fill="'+c+'"/><ellipse cx="20" cy="22" rx="6" ry="10" fill="#fff" opacity=".55" transform="rotate(25 20 22)"/></svg>'}
+ function spawn(){if(!live)return;var k=COLORS[Math.floor(Math.random()*COLORS.length)],b=document.createElement('button');
+  b.type='button';b.className='balloon';b.setAttribute('aria-label',k[0]+' balloon');b.innerHTML=balloonSVG(k[1]);
+  var w=sky.clientWidth,h=sky.clientHeight;b.style.left=Math.round(8+Math.random()*(w-110))+'px';b.style.setProperty('--h',h+'px');
+  b.style.animationDuration=(6+Math.random()*3.5)+'s';
+  b.addEventListener('pointerdown',function(e){e.preventDefault();pop(b,k)});b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pop(b,k)}});
+  b.addEventListener('animationend',function(e){if(e.animationName==='rise'||e.animationName==='popit')b.remove()});
+  sky.appendChild(b)}
+ function pop(b,k){if(b.classList.contains('pop'))return;var r=b.getBoundingClientRect(),p=sky.getBoundingClientRect();
+  b.style.transform='translateY('+(r.top-p.top-(p.height+160-b.offsetHeight))+'px)';b.classList.add('pop');
+  n++;cnt.textContent=n;blip(300,.18,'triangle');said.textContent=k[0]+'!';said.style.color=k[1];said.classList.remove('show');void said.offsetWidth;said.classList.add('show');
+  clearTimeout(said._t);said._t=setTimeout(function(){said.classList.remove('show')},1100);setTimeout(function(){say(k[0]+'!',1.5)},120)}
+ document.getElementById('go').addEventListener('click',function(){document.getElementById('start').remove();live=true;say("Let's pop the balloons!",1.4);spawn();timer=setInterval(spawn,1100)});
+ if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){if(!document.getElementById('start')){live=e.isIntersecting;if(live&&!timer)timer=setInterval(spawn,1100);if(!live){clearInterval(timer);timer=null}}})}).observe(sky);
+})();
+</script>
+</body>
+</html>
