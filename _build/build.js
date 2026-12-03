@@ -1,10 +1,15 @@
-// Builds ../index.html from template.html, drawing the characters as inline SVG.
+// Builds the pages from templates, drawing the characters as inline SVG.
 // Run: node _build/build.js
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const ctx={};vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(__dirname,'charlib.js'),'utf8')+';this.CH=CH;this.sh=sh;',ctx);
+const NAMES=['Bobo','Kiki','Lala','Fofo','Mishmish','Tortu'];
 const svg=(n,label)=>`<svg viewBox="0 6 120 134" role="img" aria-label="${label||n}" class="art">${n==='Tortu'?'':ctx.sh(30)}${ctx.CH[n]()}</svg>`;
-let t=fs.readFileSync(path.join(__dirname,'template.html'),'utf8');
-t=t.replace(/\{\{CH:(\w+)(?::([^}]*))?\}\}/g,(_,n,l)=>svg(n,l));
-fs.writeFileSync(path.join(__dirname,'..','index.html'),t);
-console.log('index.html',t.length,'bytes');
+const chjs=JSON.stringify(Object.fromEntries(NAMES.map(n=>[n,svg(n)])));
+const PAGES=[['template.html','index.html'],['games.html','games/index.html']];
+for(const [src,out] of PAGES){
+ let t=fs.readFileSync(path.join(__dirname,src),'utf8');
+ t=t.replace(/\{\{CH:(\w+)(?::([^}]*))?\}\}/g,(_,n,l)=>svg(n,l)).replace('{{CHJS}}',chjs);
+ const dest=path.join(__dirname,'..',out);fs.mkdirSync(path.dirname(dest),{recursive:true});
+ fs.writeFileSync(dest,t);console.log(out,t.length,'bytes');
+}
