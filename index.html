@@ -121,6 +121,10 @@ section{position:relative;padding:clamp(48px,7vw,84px) 0}
 .said.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .score{position:absolute;top:14px;left:14px;z-index:4;background:#fff;border-radius:999px;padding:8px 16px;font:900 20px/1 Grandstander,sans-serif}
 .start{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:rgba(158,216,255,.55)}
+.more-games{text-align:center;margin-top:clamp(32px,5vw,48px)}.more-games h3{font-size:clamp(26px,3.4vw,36px);margin-bottom:16px}
+.mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px;margin:0 auto 26px}
+.mg a{display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border-radius:24px;padding:14px 8px;text-decoration:none;color:var(--ink);font:900 clamp(16px,2vw,20px)/1.1 Grandstander,sans-serif;box-shadow:0 6px 0 rgba(43,34,56,.1);transition:transform .15s}
+.mg a:hover{transform:translateY(-3px) rotate(-1deg)}.mg span{font-size:clamp(36px,5vw,48px);line-height:1}
 .game-note{text-align:center;color:var(--soft);font-size:16px;margin-top:16px}
 
 /* ---------- friends ---------- */
@@ -201,7 +205,7 @@ footer small{display:block;opacity:.9;font-size:15px}
    <svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><rect width="26" height="18" rx="5" fill="#F03A3A"/><path d="M10.5 5v8l7-4z" fill="#fff"/></svg>@BobalonKids</a>
   <nav aria-label="Page">
    <a class="pill" href="#watch">Watch</a>
-   <a class="pill" href="#play">Play</a>
+   <a class="pill" href="games/">🎮 Games</a>
    <a class="pill" href="#parents">Grown-ups</a>
    <button class="pill" id="sound" type="button" aria-pressed="true" aria-label="Sound"><span class="on">🔊 Sound on</span><span class="off">🔇 Sound off</span></button>
   </nav>
@@ -275,6 +279,15 @@ footer small{display:block;opacity:.9;font-size:15px}
    <div class="start" id="start"><button class="btn" type="button" id="go">🎈 Start!</button></div>
   </div>
   <p class="game-note">Turn the sound on to hear the colors out loud.</p>
+  <div class="more-games">
+   <h3>More games to learn and play</h3>
+   <div class="mg">
+    <a href="games/#count"><span>🔢</span>Counting</a><a href="games/#shapes"><span>🔺</span>Shapes</a><a href="games/#colors"><span>🎨</span>Colors</a>
+    <a href="games/#words"><span>💬</span>Words</a><a href="games/#abc"><span>🔤</span>ABC</a><a href="games/#memory"><span>🃏</span>Memory</a>
+    <a href="games/#pattern"><span>🧩</span>Patterns</a><a href="games/#sizes"><span>📏</span>Big or small</a><a href="games/#add"><span>➕</span>Adding</a>
+   </div>
+   <a class="btn" href="games/">🎮 See all games</a>
+  </div>
  </div>
 </section>
 
@@ -323,6 +336,7 @@ footer small{display:block;opacity:.9;font-size:15px}
    <a href="https://www.youtube.com/@BobalonKids">YouTube</a>
    <a href="privacy/">Privacy</a>
    <a href="terms/">Terms</a>
+   <a href="games/">Games</a>
    <a href="#top">Back to top ↑</a>
   </nav>
   <small>© 2026 Bobalon · Made with love for little ones</small>
