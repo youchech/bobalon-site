@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-03T21:50:00Z",
+  "channel_id": "UCALY2jZg_Oadb_Pkcd3idJg",
+  "updated": "2026-12-03T20:47:19+00:00",
   "videos": [
-    {"id": "FA4ft0LyzmE", "title": "Snowy Day Colors with Bobo", "published": "2026-12-03T20:46:00Z", "short": true},
-    {"id": "Rsxgrnf0WvY", "title": "Snowy Day Colors with Bobo ❄️ Learn Colors for Toddlers | Bobalon", "published": "2026-12-03T13:00:00Z", "short": false}
+    {
+      "id": "FA4ft0LyzmE",
+      "title": "Snowy Colors! Sing Along with Bobo 🎶 #shorts",
+      "published": "2026-12-03T20:47:19+00:00",
+      "short": true
+    },
+    {
+      "id": "Rsxgrnf0WvY",
+      "title": "Snowy Day Colors with Bobo ❄️ Learn Colors for Toddlers | Bobalon",
+      "published": "2026-12-03T19:38:34+00:00",
+      "short": false
+    }
   ]
 }
