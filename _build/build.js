@@ -6,10 +6,11 @@ vm.runInContext(fs.readFileSync(path.join(__dirname,'charlib.js'),'utf8')+';this
 const NAMES=['Bobo','Kiki','Lala','Fofo','Mishmish','Tortu'];
 const svg=(n,label)=>`<svg viewBox="0 6 120 134" role="img" aria-label="${label||n}" class="art">${n==='Tortu'?'':ctx.sh(30)}${ctx.CH[n]()}</svg>`;
 const chjs=JSON.stringify(Object.fromEntries(NAMES.map(n=>[n,svg(n)])));
+const chinner=JSON.stringify(Object.fromEntries(NAMES.map(n=>[n,(n==='Tortu'?'':ctx.sh(30))+ctx.CH[n]()])));
 const PAGES=[['template.html','index.html'],['games.html','games/index.html']];
 for(const [src,out] of PAGES){
  let t=fs.readFileSync(path.join(__dirname,src),'utf8');
- t=t.replace(/\{\{CH:(\w+)(?::([^}]*))?\}\}/g,(_,n,l)=>svg(n,l)).replace('{{CHJS}}',chjs);
+ t=t.replace(/\{\{CH:(\w+)(?::([^}]*))?\}\}/g,(_,n,l)=>svg(n,l)).replace('{{CHJS}}',chjs).replace('{{CHINNER}}',chinner);
  const dest=path.join(__dirname,'..',out);fs.mkdirSync(path.dirname(dest),{recursive:true});
  fs.writeFileSync(dest,t);console.log(out,t.length,'bytes');
 }
