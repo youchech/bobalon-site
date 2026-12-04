@@ -1,16 +1,82 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy · Bobalon</title><meta name="description" content="Bobalon: gentle, fun learning videos for children aged 1 to 4.">
-<link rel="icon" href="../favicon.png"><style>:root{--bg:#FFF8EC;--ink:#2b2238;--soft:#6a5f78;--red:#F23B3B;--card:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#1E2240;--ink:#F3EEFC;--soft:#B9B0CC;--card:#2A2F55}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:760px;margin:0 auto;padding:32px 16px 48px}a{color:var(--red)}h1,h2{line-height:1.2}
-.logo{width:100%;max-width:520px;height:auto;display:block;margin:8px auto 16px}
-.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px}
-.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px;padding:0;list-style:none}
-.cast li{background:var(--card);border-radius:14px;padding:10px 14px}footer{margin-top:40px;font-size:15px;color:var(--soft)}</style></head><body><main>
-<h1>Bobalon Privacy Policy</h1>
-<p>Last updated: 3 December 2026</p>
-<p>Bobalon is a YouTube channel for young children (@BobalonKids). This page explains how the Bobalon Uploader, the small private tool that uploads Bobalon's own videos to YouTube, handles data.</p>
-<ul><li><b>Who uses it.</b> Only the owner of the Bobalon channel. It is not offered to anyone else.</li><li><b>What it accesses.</b> With the owner's permission, it uses the YouTube Data API to upload videos,   set thumbnails and add videos to playlists on the Bobalon channel only.</li><li><b>What it stores.</b> Nothing about viewers. It stores no personal data, collects no data from children or   anyone else, and uses no cookies, ads tracking or analytics of its own. The upload permission (an OAuth   token) is kept as an encrypted secret in the owner's private GitHub repository.</li><li><b>Sharing.</b> No data is sold or shared with anyone.</li><li><b>Children.</b> Every video is marked "made for kids" on YouTube. Viewing happens on YouTube under   YouTube's own privacy policy: <a href="https://www.youtube.com/t/privacy">https://www.youtube.com/t/privacy</a> and Google's: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li><b>Removing access.</b> The owner can remove the tool's access at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a></li><li><b>Contact.</b> Questions: contact the channel through its YouTube "About" page.</li></ul>
-<footer><a href="../">Home</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · © 2026 Bobalon</footer>
-</main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy Policy · Bobalon</title>
+<meta name="description" content="Bobalon: gentle, fun learning videos and games for children aged 1 to 4.">
+<meta name="theme-color" content="#8ED1FC">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@800;900&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#F03A3A;--red-d:#C92424;--yellow:#FFD23F;--yellow-d:#E0A800;--blue:#1F6FE0;--blue-d:#1550A8;--ink:#2b2238;--soft:#5f5470;--cream:#FFF8EE;--sky:#8ED1FC;--sky2:#D7F0FF}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(180deg,var(--sky) 0,var(--sky2) 260px,var(--cream) 520px);color:var(--ink);font:600 18px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2{font-family:Grandstander,Nunito,sans-serif;font-weight:900;line-height:1.1;margin:0}
+a{color:var(--blue);font-weight:800;overflow-wrap:anywhere}
+:focus-visible{outline:4px solid var(--blue);outline-offset:3px;border-radius:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.top img{height:64px;width:auto;display:block}
+.top nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.pill{display:inline-flex;align-items:center;min-height:46px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.9);color:var(--ink);text-decoration:none;font-weight:800;font-size:16px;box-shadow:0 3px 0 rgba(43,34,56,.12)}
+main{max-width:820px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-left)) 40px max(16px,env(safe-area-inset-right))}
+.head{text-align:center;margin:6px 0 22px}
+.head .pic{width:120px;margin:0 auto 6px}
+.head h1{font-size:clamp(34px,6vw,54px)}
+.head p{margin:8px 0 0;color:var(--soft)}
+.art{width:100%;height:auto;display:block;overflow:visible}
+.eye{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
+.card{background:#fff;border-radius:28px;padding:clamp(18px,3vw,30px);box-shadow:0 8px 0 rgba(43,34,56,.08)}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.items li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start;background:var(--cream);border-radius:20px;padding:14px 16px}
+.items .ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#fff;font-size:28px}
+.items b{display:block;font:900 20px/1.2 Grandstander,sans-serif;margin-bottom:2px}
+.items p{margin:0;color:#4a4058}
+.note{margin:18px 0 0;text-align:center;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:60px;padding:12px 28px;border-radius:999px;font:900 22px/1 Grandstander,Nunito,sans-serif;text-decoration:none;color:#fff;background:var(--red);box-shadow:0 6px 0 var(--red-d)}
+.btn.y{background:var(--yellow);color:var(--ink);box-shadow:0 6px 0 var(--yellow-d)}
+.btn.b{background:var(--blue);box-shadow:0 6px 0 var(--blue-d)}
+.row{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:22px}
+footer{background:#4FAE34;color:#fff;text-align:center;padding:18px 16px calc(24px + env(safe-area-inset-bottom));margin-top:20px}
+footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 10px;margin-bottom:8px}
+footer a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.18);min-height:44px;display:inline-flex;align-items:center}
+footer small{font-size:15px;opacity:.9}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.head .pic{animation:bob 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (max-width:560px){.top img{height:46px}.pill{font-size:14px;padding:8px 12px}.items li{grid-template-columns:40px minmax(0,1fr);gap:10px;padding:12px}.items .ic{width:40px;height:40px;font-size:22px}.btn{width:100%;max-width:340px}}
+</style>
+</head>
+<body>
+<div class="top">
+ <a href="/" aria-label="Bobalon home"><picture><source srcset="/logo-clear.webp" type="image/webp"><img src="/logo-clear.png" width="900" height="436" alt="Bobalon"></picture></a>
+ <nav aria-label="Main"><a class="pill" href="/">🏠 Home</a><a class="pill" href="/games/">🎮 Games</a></nav>
+</div>
+<main>
+<div class="head"><div class="pic"><svg viewBox="0 6 120 134" role="img" aria-label="Tortu" class="art"><ellipse cx="60" cy="133" rx="40" ry="5" fill="#000" opacity=".1"/><ellipse cx="36" cy="124" rx="9" ry="6" fill="#8BC34A"/><ellipse cx="80" cy="124" rx="9" ry="6" fill="#8BC34A"/><circle cx="96" cy="94" r="20" fill="#8BC34A"/><path d="M18 120C18 80 36 62 62 62C86 62 92 84 92 120Z" fill="#2E7D32"/><path d="M40 78L56 72L70 80L70 98L54 104L40 96Z M30 104L40 96L54 104L54 118L30 118Z M70 98L84 104L86 118L54 118L54 104Z" fill="#43A047" stroke="#1B5E20" stroke-width="1.5"/><path d="M14 120H96" stroke="#1B5E20" stroke-width="4" stroke-linecap="round"/><g class="eye"><ellipse cx="89.5" cy="90" rx="2.5" ry="3.25" fill="#2b2238"/><circle cx="90.4" cy="88.8" r="0.95" fill="#fff"/></g><g class="eye"><ellipse cx="102.5" cy="90" rx="2.5" ry="3.25" fill="#2b2238"/><circle cx="103.4" cy="88.8" r="0.95" fill="#fff"/></g><ellipse cx="85.5" cy="94.5" rx="2.5" ry="1.6" fill="#ff6b8b" opacity=".5"/><ellipse cx="106.5" cy="94.5" rx="2.5" ry="1.6" fill="#ff6b8b" opacity=".5"/><path d="M93 94 q3 3.5 6 0" stroke="#2b2238" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg></div><h1>Privacy Policy</h1><p>Last updated: 4 December 2026</p></div>
+<div class="card">
+<p style="margin-top:0">Bobalon is a YouTube channel for young children (@BobalonKids) with this website, bobalon.com. This page explains what data the website, the games and the Bobalon Uploader (the small private tool that uploads Bobalon's own videos to YouTube) handle.</p>
+<ul class="items">
+<li><span class="ic">🙈</span><div><b>We collect nothing about children</b><p>Bobalon has no accounts, sign-ups, forms, ads, tracking or analytics. We never ask for a name, email or any other personal information.</p></div></li>
+<li><span class="ic">🎮</span><div><b>Games</b><p>Game progress, stars, stickers and the sound on/off choice are saved only in your own browser (local storage) on your device. They are never sent to us or anyone else. Grown-ups can clear them with “Start over” on the games page, or by clearing the browser's site data.</p></div></li>
+<li><span class="ic">🔊</span><div><b>Voices</b><p>The friends speak using your device's built-in text-to-speech voice. Depending on your device and browser, that feature is provided by your operating system or browser maker.</p></div></li>
+<li><span class="ic">▶️</span><div><b>Videos</b><p>Videos play from YouTube in privacy-enhanced mode (youtube-nocookie.com), and only load after you tap play. Watching happens under YouTube's privacy policy: <a href="https://www.youtube.com/t/privacy">youtube.com/t/privacy</a> and Google's: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Every Bobalon video is marked “made for kids”.</p></div></li>
+<li><span class="ic">🌐</span><div><b>Hosting and fonts</b><p>The site is hosted on GitHub Pages and uses Google Fonts. Like any website, these services receive basic technical information such as your IP address to deliver the pages.</p></div></li>
+<li><span class="ic">📤</span><div><b>The Bobalon Uploader</b><p>Used only by the owner of the Bobalon channel. With the owner's permission it uses the YouTube Data API to upload videos, set thumbnails and add videos to playlists on the Bobalon channel only. It stores nothing about viewers. Its upload permission (an OAuth token) is kept as an encrypted secret in the owner's private GitHub repository. The owner can remove its access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p></div></li>
+<li><span class="ic">🤝</span><div><b>Sharing</b><p>No data is sold or shared with anyone.</p></div></li>
+<li><span class="ic">💌</span><div><b>Contact</b><p>Questions: contact the channel through its YouTube “About” page.</p></div></li>
+</ul>
+</div>
+<p class="note">See also our <a href="/terms/">Terms of Service</a>.</p>
+
+</main>
+<footer>
+ <nav aria-label="Footer"><a href="/">Home</a><a href="/games/">Games</a><a href="https://www.youtube.com/@BobalonKids">YouTube</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+ <small>© 2026 Bobalon · Made with love for little ones</small>
+</footer>
+</body>
+</html>
