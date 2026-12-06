@@ -249,7 +249,7 @@ footer a{color:var(--ink);font-weight:800;margin:0 8px}
      <button class="btn y" type="button" id="advGo">▶ Play</button>
     </div>
    </div>
-   <button class="stk-card" type="button" id="stkGo"><span class="peek" id="stkPeek">🎈🌈⭐</span><h2>My Stickers</h2><b id="stkInfo">0 of 30 collected</b></button>
+   <button class="stk-card" type="button" id="stkGo"><span class="peek" id="stkPeek">🎈⭐🦋</span><h2>My Stickers</h2><b id="stkInfo">0 of 30 collected</b></button>
   </div>
 
   <h2 class="sub-h">All the games</h2>
@@ -344,7 +344,7 @@ function ball(c){return '<svg class="shape" viewBox="0 0 100 100" aria-hidden="t
 function balloon(c){return '<svg class="shape" viewBox="0 0 60 100" aria-hidden="true"><path d="M30 70q-6 12 2 26" stroke="#8a7a99" stroke-width="2" fill="none"/><path d="M24 72l6-7 6 7z" fill="'+c+'"/><ellipse cx="30" cy="36" rx="27" ry="33" fill="'+c+'"/><ellipse cx="20" cy="22" rx="6" ry="10" fill="#fff" opacity=".55" transform="rotate(25 20 22)"/></svg>'}
 var THINGS=[['🍎','apple','apples'],['⭐','star','stars'],['🎈','balloon','balloons'],['🐟','fish','fish'],['🌸','flower','flowers'],['🍓','strawberry','strawberries'],['🚗','car','cars'],['🦆','duck','ducks'],['🍌','banana','bananas'],['🐞','ladybug','ladybugs'],['⚽','ball','balls'],['🧁','cupcake','cupcakes']];
 var WORDS=[['🐶','dog'],['🐱','cat'],['🍎','apple'],['⚽','ball'],['🚗','car'],['🐟','fish'],['🌙','moon'],['☀️','sun'],['🌳','tree'],['🍌','banana'],['🦆','duck'],['🎂','cake'],['🌸','flower'],['🏠','house'],['👟','shoe'],['🚌','bus'],['🐮','cow'],['🐷','pig'],['🥛','milk'],['🧸','teddy'],['🐘','elephant'],['🍪','cookie'],['🛁','bath'],['🛏️','bed'],['📚','book'],['🐸','frog'],['🐰','bunny'],['🐻','bear'],['🌧️','rain'],['❄️','snow'],['🚂','train'],['✈️','plane'],['🦋','butterfly'],['🍕','pizza'],['🎩','hat'],['🧦','socks']];
-var ABC=[['A','🍎','apple'],['B','⚽','ball'],['C','🐱','cat'],['D','🐶','dog'],['E','🥚','egg'],['F','🐟','fish'],['G','🍇','grapes'],['H','🎩','hat'],['I','🍦','ice cream'],['J','🧃','juice'],['K','🪁','kite'],['L','🦁','lion'],['M','🌙','moon'],['N','👃','nose'],['O','🍊','orange'],['P','🐷','pig'],['Q','👸','queen'],['R','🌈','rainbow'],['S','☀️','sun'],['T','🌳','tree'],['U','☂️','umbrella'],['V','🚐','van'],['W','🐳','whale'],['X','🦊','fox'],['Y','🪀','yo-yo'],['Z','🦓','zebra']];
+var ABC=[['A','🍎','apple'],['B','⚽','ball'],['C','🐱','cat'],['D','🐶','dog'],['E','🥚','egg'],['F','🐟','fish'],['G','🍇','grapes'],['H','🎩','hat'],['I','🍦','ice cream'],['J','🧃','juice'],['K','🪁','kite'],['L','🦁','lion'],['M','🌙','moon'],['N','👃','nose'],['O','🍊','orange'],['P','🐷','pig'],['Q','👸','queen'],['R','🐰','rabbit'],['S','☀️','sun'],['T','🌳','tree'],['U','☂️','umbrella'],['V','🚐','van'],['W','🐳','whale'],['X','🦊','fox'],['Y','🪀','yo-yo'],['Z','🦓','zebra']];
 var TILE=['#F03A3A','#1F6FE0','#FFB000','#4FBF3A','#FF8A1F','#9B5DE5','#FF6FA8'];
 var FRIENDS=['Bobo','Kiki','Lala','Fofo','Mishmish','Tortu'];
 var CATS={food:['🍎','🍌','🍓','🍇','🍕','🍪','🥕','🧀','🍉','🥦'],animals:['🐶','🐱','🐮','🐷','🐸','🐰','🦁','🐘','🐵','🦒'],vehicles:['🚗','🚌','🚂','✈️','🚲','🚀','🚜','⛵'],clothes:['👕','👟','🧦','🎩','👗','🧢','🧤','🧣'],sea:['🐟','🐳','🐙','🦀','🐬','🦈','🐠'],sky:['🐦','🦋','🐝','✈️','🎈','🦅','🪁']};
@@ -417,7 +417,7 @@ var ADV=[['colors',1],['count',1],['shapes',1],['sizes',1],['memory',1],['words'
  ['letters',2],['maze',1],['sort',2],['count',4],['memory',3],['add',2],['shapes',4],['jigsaw',4],['pattern',4],['maze',4],
  ['words',6],['odd',6],['sort',6],['shadow',7],['memory',6],['add',6],['jigsaw',8],['pattern',8],['letters',8],['maze',9]];
 var MILE={5:'Kiki',10:'Fofo',15:'Lala',20:'Mishmish',25:'Tortu',30:'Bobo'};
-var STK=['🎈','🌈','🍦','🦋',null,'🌻','🍓','🚂','🐝',null,'🪁','🍉','⛵','🐞',null,'🧸','🍭','🦄','🐠',null,'🚀','🌙','🍩','🎂',null,'🦒','🐳','🎨','🏆',null];
+var STK=['🎈','🍎','🍦','🦋',null,'🌻','🍓','🚂','🐝',null,'🪁','🍉','⛵','🐞',null,'🧸','🍭','🦄','🐠',null,'🚀','🌙','🍩','🎂',null,'🦒','🐳','🎨','🏆',null];
 function stars(l){return P.adv[l]||0}
 function unlocked(l){return l===1||stars(l-1)>0}
 function nextLevel(){for(var l=1;l<=30;l++)if(!stars(l))return l;return 30}
@@ -435,7 +435,7 @@ function drawHub(){var done=0;for(var l=1;l<=30;l++)if(stars(l))done++;
  $('advInfo').textContent=done?('Level '+Math.min(30,done+(done<30?1:0))+' of 30 · ⭐ '+totalStars()):'30 levels from easy to tricky!';
  $('advBar').style.width=(done/30*100)+'%';$('advGo').textContent=done===0?'▶ Start':done>=30?'🏆 Play again':'▶ Play level '+nextLevel();
  $('stkInfo').textContent=P.stk.length+' of 30 collected';
- $('stkPeek').textContent=P.stk.length?P.stk.slice(-3).map(function(l){return STK[l-1]||'⭐'}).join(''):'🎈🌈⭐';
+ $('stkPeek').textContent=P.stk.length?P.stk.slice(-3).map(function(l){return STK[l-1]||'⭐'}).join(''):'🎈⭐🦋';
  var h='';ORDER.forEach(function(k){var g=info(k);h+='<button class="gcard '+g.k+'" type="button" data-game="'+k+'">'+(k!=='abc'?'<span class="lv">Lv '+(P.gl[k]||1)+'</span>':'')+'<span class="pic">'+CH[g.host]+'<span class="badge">'+g.icon+'</span></span><h3>'+g.name+'</h3><span class="skill">'+g.skill+'</span></button>'});
  $('grid').innerHTML=h;$('grid').querySelectorAll('.gcard').forEach(function(b){b.addEventListener('click',function(){free(b.dataset.game,P.gl[b.dataset.game]||1)})})}
 $('advGo').addEventListener('click',function(){var d=0;for(var l=1;l<=30;l++)if(stars(l))d++;d?view('map'):playLevel(1)});
