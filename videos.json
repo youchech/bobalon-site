@@ -1,7 +1,25 @@
 {
   "channel_id": "UCALY2jZg_Oadb_Pkcd3idJg",
-  "updated": "2026-12-11T05:00:30+00:00",
+  "updated": "2026-12-11T17:00:06+00:00",
   "videos": [
+    {
+      "id": "0WIYh98HItw",
+      "title": "Peep! Sing Along with Bobo 🎶 #shorts",
+      "published": "2026-12-11T17:00:06+00:00",
+      "short": true
+    },
+    {
+      "id": "5ExyvGOIr1Y",
+      "title": "Yum! Lala's Cozy Soup Shop 🥕 Count to 10 for Toddlers | Bobalon",
+      "published": "2026-12-11T15:00:06+00:00",
+      "short": false
+    },
+    {
+      "id": "rm86DVFm_6Q",
+      "title": "Count the Socks! BRRR! WEAR IT with Bobo #shorts",
+      "published": "2026-12-11T07:00:25+00:00",
+      "short": true
+    },
     {
       "id": "WVmXsPt2oxE",
       "title": "The Wiggle Warm-Up Song 🕺 Body Parts Sing Along for Toddlers | Bobalon",
@@ -73,24 +91,6 @@
       "title": "Ball! What's Inside? with Bobo #shorts",
       "published": "2026-12-06T22:32:31+00:00",
       "short": true
-    },
-    {
-      "id": "GEedIbaEqj0",
-      "title": "Count the Gifts! What's Inside? with Bobo #shorts",
-      "published": "2026-12-05T22:33:42+00:00",
-      "short": true
-    },
-    {
-      "id": "phzagcEdByk",
-      "title": "What's Inside? Sing Along with Bobo 🎶 #shorts",
-      "published": "2026-12-04T22:56:03+00:00",
-      "short": true
-    },
-    {
-      "id": "Y6QLmrk6uAM",
-      "title": "What's Inside? 🎁 Surprise Gifts! Learn Toys and Count to 5 | Bobalon",
-      "published": "2026-12-04T21:21:44+00:00",
-      "short": false
     }
   ]
 }
