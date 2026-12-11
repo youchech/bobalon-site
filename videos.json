@@ -1,7 +1,19 @@
 {
   "channel_id": "UCALY2jZg_Oadb_Pkcd3idJg",
-  "updated": "2026-12-10T07:00:35+00:00",
+  "updated": "2026-12-10T17:00:02+00:00",
   "videos": [
+    {
+      "id": "gQ-L3-PuRL4",
+      "title": "Count the Socks! Bedtime with Bobo #shorts",
+      "published": "2026-12-10T17:00:02+00:00",
+      "short": true
+    },
+    {
+      "id": "CI6UwT1tvgY",
+      "title": "Shh, What's in the Box? 🎁 Sharing, Please & Thank You for Toddlers | Bobalon",
+      "published": "2026-12-10T15:00:12+00:00",
+      "short": false
+    },
     {
       "id": "SHzRLwfipcg",
       "title": "Meow! Sing Along with Bobo 🎶 #shorts",
@@ -79,18 +91,6 @@
       "title": "Blue! Snowy Colors with Bobo #shorts",
       "published": "2026-12-03T22:10:52+00:00",
       "short": true
-    },
-    {
-      "id": "FA4ft0LyzmE",
-      "title": "Snowy Colors! Sing Along with Bobo 🎶 #shorts",
-      "published": "2026-12-03T20:47:19+00:00",
-      "short": true
-    },
-    {
-      "id": "Rsxgrnf0WvY",
-      "title": "Snowy Day Colors with Bobo ❄️ Learn Colors for Toddlers | Bobalon",
-      "published": "2026-12-03T19:38:34+00:00",
-      "short": false
     }
   ]
 }
