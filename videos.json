@@ -1,7 +1,19 @@
 {
   "channel_id": "UCALY2jZg_Oadb_Pkcd3idJg",
-  "updated": "2026-12-11T17:00:06+00:00",
+  "updated": "2026-12-12T07:00:28+00:00",
   "videos": [
+    {
+      "id": "LPagNciRQyU",
+      "title": "COUNT TO 10 Sing Along with Bobo 🎶 #shorts",
+      "published": "2026-12-12T07:00:28+00:00",
+      "short": true
+    },
+    {
+      "id": "TdYhqtgSPuo",
+      "title": "Where Did the Ball Go? 🔍 Learn Shapes for Toddlers | Bobalon",
+      "published": "2026-12-12T05:00:26+00:00",
+      "short": false
+    },
     {
       "id": "0WIYh98HItw",
       "title": "Peep! Sing Along with Bobo 🎶 #shorts",
@@ -78,18 +90,6 @@
       "id": "tlpNosgYAoE",
       "title": "Bedtime! Sing Along with Bobo 🎶 #shorts",
       "published": "2026-12-07T09:02:49+00:00",
-      "short": true
-    },
-    {
-      "id": "Hxh3YzDgPsA",
-      "title": "Bedtime Routine with Bobo 🌙 Bath, Brush Teeth, Sleep | Bobalon for Toddlers",
-      "published": "2026-12-07T01:57:23+00:00",
-      "short": false
-    },
-    {
-      "id": "9wVpKtZlHHQ",
-      "title": "Ball! What's Inside? with Bobo #shorts",
-      "published": "2026-12-06T22:32:31+00:00",
       "short": true
     }
   ]
