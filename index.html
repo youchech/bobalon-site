@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bobalon: simple songs for little ones</title>
-<meta name="claude:search" content="Home page of Bobalon, a children's sing-along cartoon channel. Visitors meet a hand-drawn cartoon family and friends, tap them to say hello, read the words of the first song and play a bubble counting game. Bright flat colours with thick ink lines, like a nursery rhyme website.">
-<meta name="description" content="Bobalon makes simple sing-along songs for children aged 1 to 4. Sing, wash, scrub, shake and clap with Bobo, Lala, Kiki and Fofo.">
-<meta name="theme-color" content="#bfe3f2">
-<meta property="og:title" content="Bobalon: simple songs for little ones">
-<meta property="og:description" content="Sing-along songs for children aged 1 to 4, with Bobo, his family and his friends.">
+<title>Bobalon: family songs for little ones</title>
+<meta name="claude:search" content="Home page of Bobalon, a children's sing-along cartoon channel. Visitors meet a cartoon family of six, tap them to see them clap, read the words of the family bus song and play a bubble counting game. Bright sky blue, yellow and red with bold ink lines, like a children's television cartoon.">
+<meta name="description" content="Bobalon makes simple family songs for children aged 1 to 4. Sing, wave, clap and count with Sami, Lala, Maya, Nino, Mama and Papa.">
+<meta name="theme-color" content="#8fdcff">
+<meta property="og:title" content="Bobalon: family songs for little ones">
+<meta property="og:description" content="Sing-along songs for children aged 1 to 4, with one cartoon family.">
 <meta property="og:image" content="https://bobalon.com/pictures/cast.jpg">
 <meta property="og:url" content="https://bobalon.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -16,7 +16,7 @@
 <style>
 @font-face{font-family:Title;src:url(pictures/title.woff2);font-display:swap}
 @font-face{font-family:Text;src:url(pictures/text.woff2);font-display:swap}
-:root{color-scheme:light;--ink:#2f2a2a;--red:#d9443a;--yellow:#f2bd35;--blue:#3f7fc4;--deep:#2c64a3;--sky:#bfe3f2;--grass:#a9c977;--paper:#fdf6e3;--line:5px solid var(--ink)}
+:root{color-scheme:light;--ink:#141414;--red:#d92b20;--yellow:#ffd21f;--blue:#1f6fcb;--deep:#174f96;--sky:#8fdcff;--grass:#84cf3a;--paper:#fff8e1;--line:5px solid var(--ink)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--sky);color:var(--ink);font:18px/1.5 Text,system-ui,sans-serif;overflow-x:clip}
@@ -33,17 +33,17 @@ nav a{display:inline-flex;align-items:center;min-height:44px;font:20px/1 Title,T
 nav a:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
 
 .hero{text-align:center;overflow:hidden}
-.logo{display:block;width:min(600px,88vw);height:auto;margin:4px auto 18px}
+.logo{display:block;width:min(560px,88vw);height:auto;margin:4px auto 18px}
 .hero p{font-size:21px;max-width:32em;margin:10px auto 0}
 .go{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:22px}
-.lawn{position:relative;margin-top:26px;padding-bottom:26px}
-.lawn::before{content:"";position:absolute;inset:auto -10% 0;height:38%;background:var(--grass);border-top:6px solid #6d9347;border-radius:50% 50% 0 0/14% 14% 0 0}
+.lawn{position:relative;margin-top:26px;padding-bottom:0}
+.lawn::before{content:"";position:absolute;inset:auto -10% 0;height:52%;background:var(--grass);border-top:6px solid #4a9a1f;border-radius:50% 50% 0 0/14% 14% 0 0}
 .row{position:relative;display:flex;justify-content:center;align-items:flex-end;max-width:1180px;margin:auto;padding-inline:8px}
-.kid{position:relative;flex:1 1 0;max-width:200px;padding:0;border:0;background:none;margin-inline:-6px}
+.kid{position:relative;flex:1 1 0;max-width:214px;padding:0;border:0;background:none;margin-inline:-10px}
 .kid img{display:block;width:100%;height:auto;transform-origin:50% 100%;animation:sway 2.67s ease-in-out infinite alternate}
 .kid:nth-child(even) img{animation-delay:-1.33s}
 .kid.hi img{animation:jump .67s ease-out 2}
-.kid span{display:block;font:clamp(15px,2vw,22px)/1.2 Title,Text,sans-serif}
+.kid span{position:absolute;left:50%;bottom:16px;translate:-50% 0;padding:7px 20px;border-radius:99px;border:4px solid #fff;color:#fff;font:clamp(15px,2vw,22px)/1.2 Title,Text,sans-serif}
 @keyframes sway{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
 @keyframes jump{40%{transform:translateY(-26px)}}
 
@@ -57,7 +57,7 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:4px;text-underli
 
 .play{background:var(--blue);color:#fff;padding-block:64px;text-align:center}
 .play p{margin:8px auto 22px;font-size:20px;max-width:34em}
-#tub{position:relative;height:400px;border:var(--line);border-radius:26px;background:#d8ecf5;overflow:hidden;color:var(--ink)}
+#tub{position:relative;height:400px;border:var(--line);border-radius:26px;background:#d3f0ff;overflow:hidden;color:var(--ink)}
 .bub{position:absolute;width:104px;height:104px;border-radius:50%;border:5px solid var(--ink);background:radial-gradient(circle at 32% 30%,#fff 0 11%,transparent 12%),rgba(255,255,255,.6);font:40px/1 Title,Text,sans-serif;animation:float 2.4s ease-in-out infinite alternate}
 .bub:nth-child(odd){animation-delay:-1.2s}
 @keyframes float{to{transform:translateY(-16px)}}
@@ -67,7 +67,9 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:4px;text-underli
 .meet{background:var(--paper);border-top:var(--line);padding-block:64px}
 .meet ul{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
 .meet li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:center}
-.face{width:104px;height:104px;border:var(--line);border-radius:50%;background:var(--sky) no-repeat 50% 0/118%}
+.face{width:104px;height:104px;border:var(--line);border-radius:50%;background:var(--sky) no-repeat 50% 0/122%}
+.next{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.next li{padding:9px 20px;border:4px solid var(--ink);border-radius:99px;background:#fff}
+.coming{margin-top:40px}
 .old{background:#fff;border-top:var(--line);padding-block:64px}
 .old .two{align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
 .old dl{margin:0;display:grid;gap:18px}.old dt{font:23px/1.2 Title,Text,sans-serif}.old dd{margin:2px 0 0}
@@ -81,23 +83,26 @@ footer{background:var(--ink);color:#fff;padding-block:26px;text-align:center}
 <header class="hero" id="top">
  <nav aria-label="Main"><a href="#song">Songs</a><a href="#play">Play</a><a href="#meet">Family</a><a href="#grownups">Grown-ups</a></nav>
  <div class="in">
-  <img class="logo" src="pictures/logo.webp" width="1300" height="700" alt="Bobalon">
-  <h1>Simple songs for little ones</h1>
-  <p>Sing, clap and learn every day with Bobo, his family and his friends. For children aged 1 to 4.</p>
+  <img class="logo" src="pictures/logo.webp" width="1287" height="538" alt="Bobalon">
+  <h1>Family songs for little ones</h1>
+  <p>Sing, wave, clap and count with Mama, Papa, Sami, Lala, Maya and Nino. For children aged 1 to 4.</p>
   <div class="go"><a class="btn" href="https://www.youtube.com/@BobalonKids?sub_confirmation=1">Subscribe on YouTube</a><a class="btn light" href="#song">Sing the first song</a></div>
  </div>
  <div class="lawn"><div class="row" id="row" role="group" aria-label="Tap someone to say hello"></div></div>
 </header>
 
 <main>
-<section class="song" id="song"><div class="in two">
- <div id="screen"><img class="screen" src="pictures/wash-your-hands.jpg" width="1280" height="720" alt="Bobo and Lala wash their hands at the sink"></div>
- <div><h2>Wash Your Hands</h2><p>Our first song. Sing it at the sink: it lasts about a minute.</p>
-  <ul class="words" id="words"></ul></div>
+<section class="song" id="song"><div class="in">
+ <div class="two">
+  <div id="screen"><img class="screen" src="pictures/bus.jpg" width="1280" height="720" alt="The whole family rides in the yellow bus through a sunny town"></div>
+  <div><h2>The Family Bus</h2><p>Our first song. Papa drives, and one more person gets on every time.</p>
+   <ul class="words" id="words"></ul></div>
+ </div>
+ <div class="coming"><h3>Songs we are making next</h3><ul class="next"><li>Splash With Sami</li><li>Baa Baa Black Sheep</li><li>Swim With Me</li><li>Crunch and Munch</li><li>Play With Me</li><li>Where Is Lala?</li><li>Hello, Farm!</li></ul></div>
 </div></section>
 
 <section class="play" id="play"><div class="in">
- <h2>Pop the soap bubbles</h2><p>Find number 1, then 2, then 3, all the way to 10.</p>
+ <h2>Pop the bath bubbles</h2><p>Find number 1, then 2, then 3, all the way to 10.</p>
  <div id="tub"><div id="done" hidden><span>You counted to 10!</span><button class="btn" id="again" type="button">Play again</button></div></div>
 </div></section>
 
@@ -106,8 +111,8 @@ footer{background:var(--ink);color:#fff;padding-block:26px;text-align:center}
 <section class="old" id="grownups"><div class="in two">
  <h2>For grown-ups</h2>
  <dl>
-  <div><dt>What children practise</dt><dd>Everyday habits, first words, counting and moving to a beat. Each song uses a few words and repeats them slowly.</dd></div>
-  <div><dt>How the songs are made</dt><dd>The words and the cartoon family are our own. The singing and music are made with AI tools.</dd></div>
+  <div><dt>What children practise</dt><dd>First words, names, counting and moving to a beat. Each song uses a few words and repeats them slowly.</dd></div>
+  <div><dt>How the songs are made</dt><dd>We write the words ourselves. The pictures, the singing and the music are made with the help of AI tools.</dd></div>
   <div><dt>Privacy</dt><dd>This site has no accounts, ads or tracking. Videos play on YouTube, under YouTube’s own rules. <a href="privacy/">Read the privacy page</a>.</dd></div>
  </dl>
 </div></section>
@@ -119,30 +124,30 @@ footer{background:var(--ink);color:#fff;padding-block:26px;text-align:center}
  // Put the YouTube id of the first song here on launch day and the picture becomes the video.
  const VIDEO = '';
  const people = [
-  ['papa', 'Papa', 'Loves to dance, even in the kitchen.'],
-  ['lala', 'Lala', 'Bobo’s big sister. She knows all the words.'],
-  ['bobo', 'Bobo', 'The little one who wants to try everything himself.'],
-  ['kiki', 'Kiki', 'Bobo’s friend. She claps the loudest.'],
-  ['fofo', 'Fofo', 'Asks good questions and loves to count.'],
-  ['mama', 'Mama', 'Always ready with a towel and a song.']];
+  ['papa', 'Papa', 'Drives the bus and makes everybody laugh.', '#1a66c4'],
+  ['lala', 'Lala', 'Loves to sing and make things.', '#d23a80'],
+  ['sami', 'Sami', 'Always moving, always asking why.', '#b86a00'],
+  ['maya', 'Maya', 'Ready for every adventure.', '#8a4fc0'],
+  ['nino', 'Nino', 'Counts everything: one, two, three!', '#17803a'],
+  ['mama', 'Mama', 'Has time, a towel and a hug for everyone.', '#d9302c']];
  const $ = id => document.getElementById(id);
 
- $('row').innerHTML = people.map(([id, name]) => `<button class="kid" type="button" data-id="${id}"><img src="pictures/${id}.svg" width="420" height="${{papa: 920, mama: 886, lala: 738, bobo: 708, kiki: 708, fofo: 716}[id]}" alt=""><span>${name}</span></button>`).join('');
+ $('row').innerHTML = people.map(([id, name, , col]) => `<button class="kid" type="button" data-id="${id}"><img src="pictures/${id}.webp" width="360" height="${/papa|mama/.test(id) ? 676 : 520}" alt=""><span style="background:${col}">${name}</span></button>`).join('');
  $('row').addEventListener('click', e => {
   const b = e.target.closest('.kid'); if (!b || b.classList.contains('hi')) return;
   const img = b.querySelector('img');
-  img.src = `pictures/${b.dataset.id}-hi.svg`; b.classList.add('hi');
-  setTimeout(() => { img.src = `pictures/${b.dataset.id}.svg`; b.classList.remove('hi'); }, 1400);
+  img.src = `pictures/${b.dataset.id}-hi.webp`; b.classList.add('hi');
+  setTimeout(() => { img.src = `pictures/${b.dataset.id}.webp`; b.classList.remove('hi'); }, 1400);
  });
- $('people').innerHTML = people.map(([id, name, text]) => `<li><div class="face" style="background-image:url(pictures/${id}.svg)"></div><div><h3>${name}</h3><p>${text}</p></div></li>`).join('');
+ $('people').innerHTML = people.map(([id, name, text]) => `<li><div class="face" style="background-image:url(pictures/${id}.webp)"></div><div><h3>${name}</h3><p>${text}</p></div></li>`).join('');
 
- const verses = ['Wash', 'Scrub', 'Shake', 'Clap'];
- const show = n => { $('words').innerHTML = verses.map((v, i) => { const l = v.toLowerCase(), line = `${v}, ${l}, ${l} your hands`;
-  return `<li><button type="button" aria-expanded="${i === n}" data-n="${i}">${v}, ${l}, ${l}</button>${i === n ? `<p>${line}<br>${v} them just like me<br>${line}<br>One, two, three!</p>` : ''}</li>`; }).join(''); };
+ const verses = [['Mama', 'she waves', 'Hello, Mama!'], ['Lala', 'she sings', 'Hello, Lala!'], ['Maya', 'she claps', 'Hello, Maya!'], ['Nino', 'he counts', 'One, two, three!'], ['Sami', 'he beeps', 'Beep, beep, Sami!']];
+ const show = n => { $('words').innerHTML = verses.map(([who, does, answer], i) =>
+  `<li><button type="button" aria-expanded="${i === n}" data-n="${i}">${who} on the bus</button>${i === n ? `<p>${who}’s on the bus and ${does} hello.<br>${answer} Off we go!<br>Beep, beep, beep! Here comes the bus!<br>Beep, beep, beep! Come ride with us!</p>` : ''}</li>`).join(''); };
  show(0);
  $('words').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const n = +b.dataset.n; show(n); $('words').querySelectorAll('button')[n].focus({preventScroll: true}); });
 
- if (VIDEO) { const f = document.createElement('iframe'); f.className = 'screen'; f.style.aspectRatio = '16/9'; f.title = 'Wash Your Hands';
+ if (VIDEO) { const f = document.createElement('iframe'); f.className = 'screen'; f.style.aspectRatio = '16/9'; f.title = 'The Family Bus';
   f.src = `https://www.youtube-nocookie.com/embed/${VIDEO}?rel=0&playsinline=1`; f.allow = 'encrypted-media; picture-in-picture; fullscreen'; $('screen').replaceChildren(f); }
 
  let next = 1;
